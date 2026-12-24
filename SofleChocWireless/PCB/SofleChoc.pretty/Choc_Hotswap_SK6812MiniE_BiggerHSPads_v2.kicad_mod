@@ -2156,16 +2156,22 @@
 		(layers "B.Cu" "B.Mask" "B.Paste")
 		(uuid "56d8ad15-6500-4b53-8359-38fe95b4067c")
 	)
-	(pad "5" smd rect
+	(pad "5" smd roundrect
 		(at -3.09 -6.17)
 		(size 2.18 2.74)
 		(layers "B.Cu" "B.Mask" "B.Paste")
+		(roundrect_rratio 0)
+		(chamfer_ratio 0.28)
+		(chamfer bottom_left)
 		(uuid "dfff0aac-eba3-4aee-8673-8e664a97741b")
 	)
-	(pad "5" smd rect
+	(pad "5" smd roundrect
 		(at 3.095 -6.16)
 		(size 2.19 3.08)
 		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0)
+		(chamfer_ratio 0.36)
+		(chamfer bottom_right)
 		(uuid "14075ecf-a9be-46ad-bfaf-cc2134423f0c")
 	)
 	(pad "6" smd rect
